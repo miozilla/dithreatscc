@@ -1,5 +1,5 @@
 # dithreatscc 🕵️‍♀️🦠👮‍♀️
-dithreatscc : Detect &amp; Investigate Threats # SCC
+dithreatscc : Detect &amp; Investigate Threats # Event Threats Detection # SCC
 
 
 ## Objective
